@@ -17,15 +17,16 @@ This resulted
 * 155 data sets of 16S by protocol NPL022 sequenced by LGC (lgc)
 * 155 data sets of 18S by protocol NPL022 sequenced by LGC (lgc)
 * 7 data sets of 16S by protocol NPL022 sequenced by Australia (ramaciotti)  
-* 30 data sets of V4 region of 18S by protocol NE08 by LifeWatch (lw) 
-* 32 data sets of V9 region of 18S by protocol NE08 by LifeWatch (lw)
+* 30 data sets of V4 region of 18S by protocol NE08 by LifeWatch (lw) [see protocol for details](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2a727dd522052240a267330fa8d01acb)
+* 32 data sets of V9 region of 18S by protocol NE08 by LifeWatch (lw) [see protocol for details](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2a727dd522052240a267330fa8d01acb)
+
 
 [Details about protocols NPL022 and NE08 are in the OSD Handbook](http://www.microb3.eu/sites/default/files/osd/OSD_Handbook_v2.0.pdf)
 
 Please note that we have different sequencing centers who did sequencing:
 
 1. LGC Genmoics, our main sequencing center who did metagenomes and 16/18S from protocol NPL022
-2. LifeWatch Italy, who kindly provided sequencing for protocol NE08 samples
+2. LifeWatch Italy, who kindly provided sequencing for protocol NE08 samples [see protocol for details](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2a727dd522052240a267330fa8d01acb)
 3. Australia - Ramaciotti, who for legal reasons had to sequence all 7 Australian sites 
 
 ## Data Deposited in public archives and available and web sites
