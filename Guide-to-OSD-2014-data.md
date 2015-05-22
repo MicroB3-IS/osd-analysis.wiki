@@ -24,6 +24,7 @@ In the days around solstice June 2014 more than 150 scientist teams collected sa
   * http://mb3is.megx.net/mg-traits/samples
 * 16S/18S analysis by SILVA-ngs 
   * will come later: expected by 2014-05-01
+  * Details below
 
 ## Additional supplementary/ancillary data 
 
@@ -37,3 +38,24 @@ You can browse and download the metagenomic data as well as analysis results gen
 * https://www.ebi.ac.uk/metagenomics/projects/ERP009703/
 
 Clicking on a sample name will take you to a page where you can view and download the results of the EBI analysis pipeline by clicking on the hyperlinks labelled "Taxonomy" or "Function" or the download icon in the "Analysis Results" column. You can also download the sequence data itself from these download pages, for example you can download the data and results for the sample identified as OSD15_2014-06-21_0m_NPL022 (ERS667653) [here](https://www.ebi.ac.uk/metagenomics/projects/ERP009703/samples/ERS667653/runs/ERR771062/results/versions/2.0#ui-id-10).
+
+# Amplicon data (16/18S rDNA) Analysis by SILVA-ngs
+
+Main analysis was done using SILVA-ngs pipeline on the workable sequence data set. 
+
+The analysis was done for the sequence data as obtained by LGC, LifeWatch and from Australia.
+
+## Analysis of 16S/18S rDNA from main sequence data set (by LGC)
+
+### 16S 
+
+* [Direct link to 16S data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2d36d9a0e44ca6860a580f9c99572c4d)
+* [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=0ac28390aded537e086224e650574773)
+
+### 18S 
+
+* [Direct link to 18S data]()
+* [Details of method and overview of results]()
+
+
+
