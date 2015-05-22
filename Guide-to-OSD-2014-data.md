@@ -11,6 +11,23 @@ You should
 
 In the days around solstice June 2014 more than 150 scientist teams collected samples around the world.
 
+This resulted
+
+* 150 metagenome data sets from around 150 sites
+* 155 data sets of 16S by protocol NPL022 sequenced by LGC (lgc)
+* 155 data sets of 18S by protocol NPL022 sequenced by LGC (lgc)
+* 7 data sets of 16S by protocol NPL022 sequenced by Australia (ramaciotti)  
+* 30 data sets of V4 region of 18S by protocol NE08 by LifeWatch (lw) 
+* 32 data sets of V9 region of 18S by protocol NE08 by LifeWatch (lw)
+
+[Details about protocols NPL022 and NE08 are in the OSD Handbook](http://www.microb3.eu/sites/default/files/osd/OSD_Handbook_v2.0.pdf)
+
+Please note that we have different sequencing centers who did sequencing:
+
+1. LGC Genmoics, our main sequencing center who did metagenomes and 16/18S from protocol NPL022
+2. LifeWatch Italy, who kindly provided sequencing for protocol NE08 samples
+3. Australia - Ramaciotti, who for legal reasons had to sequence all 7 Australian sites 
+
 ## Data Deposited in public archives and available and web sites
 
 * Sample and environmental data
@@ -22,9 +39,9 @@ In the days around solstice June 2014 more than 150 scientist teams collected sa
   * https://www.ebi.ac.uk/metagenomics/projects/ERP009703
 * Metagenome analysis by MG-Traits
   * http://mb3is.megx.net/mg-traits/samples
-* 16S/18S analysis by SILVA-ngs 
+* 16S/18S analysis by SILVAngs 
   * will come later: expected by 2014-05-01
-  * Details below
+  * see details below
 
 ## Additional supplementary/ancillary data 
 
@@ -39,9 +56,9 @@ You can browse and download the metagenomic data as well as analysis results gen
 
 Clicking on a sample name will take you to a page where you can view and download the results of the EBI analysis pipeline by clicking on the hyperlinks labelled "Taxonomy" or "Function" or the download icon in the "Analysis Results" column. You can also download the sequence data itself from these download pages, for example you can download the data and results for the sample identified as OSD15_2014-06-21_0m_NPL022 (ERS667653) [here](https://www.ebi.ac.uk/metagenomics/projects/ERP009703/samples/ERS667653/runs/ERR771062/results/versions/2.0#ui-id-10).
 
-# Amplicon data (16/18S rDNA) Analysis by SILVA-ngs
+# Amplicon data (16/18S rDNA) Analysis by SILVAngs
 
-Main analysis was done using SILVA-ngs pipeline on the workable sequence data set. 
+Main analysis was done using SILVAngs pipeline on the workable sequence data set. 
 
 The analysis was done for the sequence data as obtained by LGC, LifeWatch and from Australia.
 
@@ -54,8 +71,8 @@ The analysis was done for the sequence data as obtained by LGC, LifeWatch and fr
 
 ### 18S 
 
-* [Direct link to 18S data]()
-* [Details of method and overview of results]()
+* [Direct link to 18S data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=26a3006e7eb05bb566064e21244ef116)
+* [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=590b7430d10db452959e2bf41cd3fbe5)
 
 
 
