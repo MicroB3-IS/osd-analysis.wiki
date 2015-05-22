@@ -11,11 +11,7 @@ You should
 
 In the days around solstice June 2014 more than 150 scientist teams collected samples around the world.
 
-
-
-
 ## Data Deposited in public archives and available and web sites
-
 
 * Sample and environmental data
   * 
@@ -29,9 +25,10 @@ In the days around solstice June 2014 more than 150 scientist teams collected sa
 * 16S/18S analysis by SILVA-ngs 
   * will come later: expected by 2014-05-01
 
-## Additional supplementary data
+## Additional supplementary/ancillary data 
 
-All additional is made available at https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3
+We make available all other date (i.e. non-archived in public repositories) via MPI Bremen file server. 
+[This is the highest-level entry point.](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3)
 
 
 # Metagenomic data
