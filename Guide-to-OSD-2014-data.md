@@ -25,9 +25,9 @@ This resulted
 
 Please note that we have different sequencing centers who did sequencing:
 
-1. LGC Genmoics, our main sequencing center who did metagenomes and 16/18S from protocol NPL022
-2. LifeWatch Italy, who kindly provided sequencing for protocol NE08 samples [see protocol for details](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2a727dd522052240a267330fa8d01acb)
-3. Australia - Ramaciotti, who for legal reasons had to sequence all 7 Australian sites 
+1. LGC Genomics (shorthand: lgc), our main sequencing center who did metagenomes and 16/18S from protocol NPL022
+2. LifeWatch Italy (shorthand: lw), who kindly provided sequencing for protocol NE08 samples [see protocol for details](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2a727dd522052240a267330fa8d01acb)
+3. Australia - Ramaciotti (shorthand: ramaciotti), who for legal reasons had to sequence all 7 Australian sites 
 
 ## Data Deposited in public archives and available and web sites
 
@@ -41,7 +41,6 @@ Please note that we have different sequencing centers who did sequencing:
 * Metagenome analysis by MG-Traits
   * http://mb3is.megx.net/mg-traits/samples
 * 16S/18S analysis by SILVAngs 
-  * will come later: expected by 2014-05-01
   * see details below
 
 ## Additional supplementary/ancillary data 
@@ -69,11 +68,14 @@ The analysis was done for the sequence data as obtained by LGC, LifeWatch and fr
 
 * [Direct link to 16S data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2d36d9a0e44ca6860a580f9c99572c4d)
 * [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=0ac28390aded537e086224e650574773)
+* [MED-formatted fasta exports of 16S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2d36d9a0e44ca6860a580f9c99572c4d&path=/exports/med)
 
 ### 18S 
 
 * [Direct link to 18S data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=26a3006e7eb05bb566064e21244ef116)
-* [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=590b7430d10db452959e2bf41cd3fbe5)
+* [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=590b7430d10db452959e2bf41cd3fbe5) 
+* [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=26a3006e7eb05bb566064e21244ef116&path=/exports/med)
+
 
 
 
