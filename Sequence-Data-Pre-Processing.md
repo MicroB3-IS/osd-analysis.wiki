@@ -10,7 +10,7 @@
 
 # Illumina pre-processing workflow
 
-
+![Sketch of the sequence pre-procesing steps of OSD 2014](https://github.com/MicroB3-IS/osd-analysis/blob/master/images/osd-pre-processsing-activity-diagram-2014.png)
 
 Caption: Quality control (using FASTQC) is done after each individual step, except shotgun step 3. The QC information is only used for actual filtering before submitting the ‘workable’ datasets. Otherwise, it has a purely informative function.
 
