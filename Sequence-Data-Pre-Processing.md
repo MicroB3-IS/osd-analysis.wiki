@@ -6,7 +6,11 @@
 
 **Scope:** The workflow covers both amplicon (i.e. 16/18S rDNA) and shotgun (i.e. metagenome) data sequenced with Illumina MiSeq.
 
-**Input:** Sequences ‘as they come out of the sequencing machine’. More specifically, no filtering of any kind (e.g. quality, length) has been done yet.
+**Input:** Sequences ‘as they are delivered by the sequencing centers’. More specifically, no filtering of any kind (e.g. quality, length) has been done yet.
+
+# Data delivery by sequencing center
+
+Sequence data was delivered by tree different sequencing center. See also [Guide to OSD 2014 Data](https://github.com/MicroB3-IS/osd-analysis/wiki/Guide-to-OSD-2014-data)
 
 # Illumina pre-processing workflow
 
@@ -16,22 +20,25 @@ Caption: Quality control (using FASTQC) is done after each individual step, exce
 
 ## Workflow steps
 
-All pre-processing was done using BASH scripts. The code is available here [https://colab.mpi-bremen.de/micro-b3/svn/analysis-scripts/trunk/osd-analysis/osd-pre-processing/](https://colab.mpi-bremen.de/micro-b3/svn/analysis-scripts/trunk/osd-analysis/osd-pre-processing/)
+All pre-processing was done using Bash scripts. The code is available here [https://colab.mpi-bremen.de/micro-b3/svn/analysis-scripts/trunk/osd-analysis/osd-pre-processing/](https://colab.mpi-bremen.de/micro-b3/svn/analysis-scripts/trunk/osd-analysis/osd-pre-processing/)
 
 A graphical overview is shown above in short the steps of each pre-processing pipeline:
 
 ### 16S/18S rDNA Amplicon Data
 
 1. demultiplexing 
-Sequence data from LGC and Australia was already de-multiplexed.
-Australia de-multiplexed on its own using cutadapt.
+
+    Sequence data from all sequencing centers were already de-multiplexed.
 
 2. sort reads  (cutadapt)
+
+     Already done by LifeWatch.
 
 3. clip adapters (not done because MiSeq output has no adapters attached)
 
 4. clip primers (trimmomatic 0.32 with phred 33)
-Submitted to ENA
+
+     Submitted to ENA
 
 5. merge reads
 
@@ -40,14 +47,18 @@ Submitted to ENA
 7. filter by length
 
 8. final QC 
-submitted to ENA
+
+     Submitted to ENA.
 
 ### Metagenome (shotgun) data
 
 1. demultiplexing 
+   
+     Sequence data from all sequencing centers were already de-multiplexed.
 
 2. clip adapters (cutadapt)
-Submitted to ENA
+
+     Submitted to ENA.
 
 3. trim by quality
 
