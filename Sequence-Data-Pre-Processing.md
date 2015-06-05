@@ -34,9 +34,9 @@ A graphical overview is shown above in short the steps of each pre-processing pi
 
      Already done by LifeWatch.
 
-3. clip adapters (not done because MiSeq output has no adapters attached)
+3. clip adapters (Only done on LGC sequence reads, trimmomatic)
 
-4. clip primers (trimmomatic 0.32 with phred 33)
+4. clip primers (cutadapt)
 
      Submitted to ENA
 
@@ -56,7 +56,7 @@ A graphical overview is shown above in short the steps of each pre-processing pi
    
      Sequence data from all sequencing centers were already de-multiplexed.
 
-2. clip adapters (cutadapt)
+2. clip adapters (Trimmomatic)
 
      Submitted to ENA.
 
@@ -97,4 +97,4 @@ The output of the pre-processing workflow are quality-controlled datasets, ready
 
 # Background
 
-The software we have chosen for merging amplicon reads is[ PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long). Antonio did an extensive comparison of FLASh ([FLASh](http://ccb.jhu.edu/software/FLASH/)),[ BBMerge](http://sourceforge.net/projects/bbmap/) and[ PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long). In a nutshell, FLASh produces weird results, whereas BBMerge and PEAR have comparable outputs.[ PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long) was chosen because it is already published and thus citable.[ Detailed results and discussion of Antonio's test can be found here](https://colab.mpi-bremen.de/wiki/display/microb3/OSD+LGC+TestRun+Sept+2014+merging+comparison).  [Another detailed forum discussion on the different tools and their performance.](http://seqanswers.com/forums/showthread.php?t=43906)
+The software we have chosen for merging amplicon reads is[ PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long). Antonio did an extensive comparison of FLASH ([FLASH](http://ccb.jhu.edu/software/FLASH/)),[ BBMerge](http://sourceforge.net/projects/bbmap/) and[ PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long). In a nutshell, FLASh produces weird results, whereas BBMerge and PEAR have comparable outputs.[ PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long) was chosen because it is already published and thus citable.[ Detailed results and discussion of Antonio's test can be found here](https://colab.mpi-bremen.de/wiki/display/microb3/OSD+LGC+TestRun+Sept+2014+merging+comparison).  [Another detailed forum discussion on the different tools and their performance.](http://seqanswers.com/forums/showthread.php?t=43906)
