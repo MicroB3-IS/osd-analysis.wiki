@@ -87,13 +87,13 @@ The output of the pre-processing workflow are quality-controlled datasets, ready
 
 * For shotgun data the output files per sample are:
 
-    * raw: merged 
+    * raw: non-merged (used e.g. for EMG)
 
     * workable output files
 
         * merged (used e.g. by mg-traits) 
 
-        * non-merged (used e.g. by EMG or for assemblies)
+        * non-merged (used e.g. for assemblies)
 
 # Background
 
