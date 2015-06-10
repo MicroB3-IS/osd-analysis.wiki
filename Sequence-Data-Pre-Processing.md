@@ -77,7 +77,7 @@ The ‘raw’ version is intended for advanced users who might (1) have their ow
 
 2. **‘workable’** version is the one resulting at the end of the pre-processing workflow. The ‘workable’ version will be used for all further analyses in the consortium. This version should be recommended as it guarantees comparability results.
 
-The output of the pre-processing workflow are quality-controlled datasets, ready for analysis (e.g. SILVAngs, MG-Traits, MG-Portal among others). 
+The output of the pre-processing workflow are quality-controlled datasets, ready for analysis (e.g. SILVAngs, MG-Traits, EMG (MG-Portal) among others). 
 
 * For amplicon data the output files per sample are:
 
@@ -97,4 +97,4 @@ The output of the pre-processing workflow are quality-controlled datasets, ready
 
 # Background
 
-The software we have chosen for merging amplicon reads is [PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long). Antonio did an extensive comparison of [FLASH](http://ccb.jhu.edu/software/FLASH/), [BBMerge](http://sourceforge.net/projects/bbmap/) and [PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long). In a nutshell, FLASH produces weird results, whereas BBMerge and PEAR have comparable outputs. [PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long) was chosen because it is already published and thus citable. [Detailed results and discussion of Antonio's test can be found here](https://colab.mpi-bremen.de/wiki/display/microb3/OSD+LGC+TestRun+Sept+2014+merging+comparison).  [Another detailed forum discussion on the different tools and their performance.](http://seqanswers.com/forums/showthread.php?t=43906)
+We chose [PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long) for merging reads. Antonio did an extensive comparison of [FLASH](http://ccb.jhu.edu/software/FLASH/), [BBMerge](http://sourceforge.net/projects/bbmap/) and [PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long). In a nutshell, FLASH produces weird results, whereas BBMerge, SeqPrep and PEAR have comparable outputs. [PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long) was chosen because it is already published and thus citable. [Detailed results and discussion of Antonio's test can be found here](https://colab.mpi-bremen.de/wiki/display/microb3/OSD+LGC+TestRun+Sept+2014+merging+comparison).  [Another detailed forum discussion on the different tools and their performance.](http://seqanswers.com/forums/showthread.php?t=43906)
