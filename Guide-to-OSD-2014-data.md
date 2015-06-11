@@ -13,12 +13,12 @@ In the days around solstice June 2014 more than 150 scientist teams collected sa
 
 This resulted
 
-* 150 metagenome data sets from around 150 sites
-* 155 data sets of 16S by protocol NPL022 sequenced by LGC (lgc)
-* 155 data sets of 18S by protocol NPL022 sequenced by LGC (lgc)
-* 7 data sets of 16S by protocol NPL022 sequenced by Australia (ramaciotti)  
-* 30 data sets of V4 region of 18S by protocol NE08 by LifeWatch (lw) [see protocol for details](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2a727dd522052240a267330fa8d01acb)
-* 32 data sets of V9 region of 18S by protocol NE08 by LifeWatch (lw) [see protocol for details](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2a727dd522052240a267330fa8d01acb)
+* 150 metagenome samples from around 150 sites
+* 155 samples collected by protocol NPL022 and 16S amplicon sequenced by LGC (lgc)
+* 155 samples collected by protocol NPL022 and 18S amplicon sequenced by LGC (lgc)
+* 7 samples collected by protocol NPL022 and 16S amplicon sequenced by Australia (ramaciotti)  
+* 30 samples collected of by protocol NE08 and 18S V4 region amplicon sequenced by LifeWatch Italy (lw) [see protocol for details](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2a727dd522052240a267330fa8d01acb)
+* 32 samples collected by protocol NE08 and 18S V9 region sequenced by LifeWatch (lw) [see protocol for details](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2a727dd522052240a267330fa8d01acb)
 
 
 [Details about protocols NPL022 and NE08 are in the OSD Handbook](http://www.microb3.eu/sites/default/files/osd/OSD_Handbook_v2.0.pdf)
@@ -29,16 +29,40 @@ Please note that we have different sequencing centers who did sequencing:
 2. LifeWatch Italy (shorthand: lw), who kindly provided sequencing for protocol NE08 samples [see protocol for details](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2a727dd522052240a267330fa8d01acb)
 3. Australia - Ramaciotti (shorthand: ramaciotti), who for legal reasons had to sequence all 7 Australian sites 
 
+## Initial sequence data pre-processing
+
+The sequence data as delivered by the sequencing centers was pre-processed in order to derive common data sets on which to base follow-up analysis. [Please see wiki page on pre-processing for details](https://github.com/MicroB3-IS/osd-analysis/wiki/Sequence-Data-Pre-Processing)
+
+In summary the pre-processing results in two kinds of quality controlled sequence datasets **raw** and **workable** for each input sequence set:
+
+* For amplicon data the output files per sample are:
+
+    * raw: non-merged
+
+    * workable: merged 
+
+* For shotgun data the output files per sample are:
+
+    * raw: non-merged (used e.g. by EMG)
+
+    * workable output files
+
+        * merged (used e.g. by mg-traits) 
+
+        * non-merged (used e.g. for assemblies)
+
 ## Data Deposited in public archives and available and web sites
 
 * Sample and environmental data
   * 
 * ENA archived data
   * http://www.ebi.ac.uk/ena/data/view/PRJEB8682
-  * as of 2014-04-30 all metagenomes,16S and 18S raw data from OSD protocol NPL022
-* Metagenome analysis by EMG
+  * as of 2014-04-30 all metagenomes,16S and 18S **raw data** from OSD protocol NPL022
+  * LifeWatch 18S data still pending 
+* [All **workable data** is available here](https://zarafa.mpi-bremen.de/owncloud/index.php/apps/files?dir=/Shared/mgg/OSD/analysis-data/2014/datasets/workable/) 
+* Metagenome analysis by EMG based on **raw data**
   * https://www.ebi.ac.uk/metagenomics/projects/ERP009703
-* Metagenome analysis by MG-Traits
+* Metagenome analysis by MG-Traits based on **workable data**
   * http://mb3is.megx.net/mg-traits/samples
 * 16S/18S analysis by SILVAngs 
   * see details below
@@ -58,11 +82,11 @@ Clicking on a sample name will take you to a page where you can view and downloa
 
 # Amplicon data (16/18S rDNA) Analysis by SILVAngs
 
-Main analysis was done using SILVAngs pipeline on the workable sequence data set. 
+Main analysis was done using SILVAngs pipeline (version 119.1) on the **workable sequence data** set. 
 
 The analysis was done for the sequence data as obtained by LGC, LifeWatch and from Australia.
 
-## Analysis of 16S/18S rDNA from main sequence data set (by LGC)
+## Analysis of **workable** 16S/18S rDNA from main sequence data set (by LGC)
 
 ### 16S 
 
@@ -75,7 +99,3 @@ The analysis was done for the sequence data as obtained by LGC, LifeWatch and fr
 * [Direct link to 18S data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=26a3006e7eb05bb566064e21244ef116)
 * [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=590b7430d10db452959e2bf41cd3fbe5) 
 * [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=26a3006e7eb05bb566064e21244ef116&path=/exports/med)
-
-
-
-
