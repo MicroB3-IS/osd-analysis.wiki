@@ -95,6 +95,8 @@ The output of the pre-processing workflow are quality-controlled datasets, ready
 
         * non-merged (used e.g. for assemblies)
 
+[All workable data sets are downloadable here](https://zarafa.mpi-bremen.de/owncloud/index.php/apps/files?dir=/Shared/mgg/OSD/analysis-data/2014/datasets/workable/)
+
 # Background
 
 We chose [PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long) for merging reads. Antonio did an extensive comparison of [FLASH](http://ccb.jhu.edu/software/FLASH/), [BBMerge](http://sourceforge.net/projects/bbmap/) and [PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long). In a nutshell, FLASH produces weird results, whereas BBMerge, SeqPrep and PEAR have comparable outputs. [PEAR](http://bioinformatics.oxfordjournals.org/content/30/5/614.long) was chosen because it is already published and thus citable. [Detailed results and discussion of Antonio's test can be found here](https://colab.mpi-bremen.de/wiki/display/microb3/OSD+LGC+TestRun+Sept+2014+merging+comparison).  [Another detailed forum discussion on the different tools and their performance.](http://seqanswers.com/forums/showthread.php?t=43906)
