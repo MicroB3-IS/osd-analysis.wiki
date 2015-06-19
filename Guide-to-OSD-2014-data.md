@@ -95,7 +95,7 @@ Clicking on a sample name will take you to a page where you can view and downloa
 
 # Amplicon data (16/18S rDNA) Analysis by SILVAngs
 
-Main analysis was done using SILVAngs pipeline (version 119.1) on the **workable sequence data** set. 
+Main analysis was done using SILVAngs pipeline on the **workable sequence data** set. SILVA taxonomy version 119.1 was used for all 16S datasets and version 119 for all 18S datasets - the differences are very minor and can be viewed [here](http://www.arb-silva.de/fileadmin/silva_databases/release_119_1/tax_slv_ssu_nr_119.1.diff).
 
 The analysis was done for the sequence data as obtained by LGC, LifeWatch and from Australia.
 
