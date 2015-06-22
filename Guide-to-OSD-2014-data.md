@@ -112,3 +112,8 @@ The analysis was done for the sequence data as obtained by LGC, LifeWatch and fr
 * [Direct link to 18S data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=26a3006e7eb05bb566064e21244ef116)
 * [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=590b7430d10db452959e2bf41cd3fbe5) 
 * [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=26a3006e7eb05bb566064e21244ef116&path=/exports/med)
+
+## Analysis of **workable** 16S rDNA dataset from Australia (sequenced by RGC)
+* [Direct link to 16S data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/16s/australia)
+* [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/silva-ngs/16s/australia/report/osd2014_16s_australia-report.pdf) 
+* [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/16s/australia/exports/med)
