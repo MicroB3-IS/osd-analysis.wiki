@@ -55,6 +55,7 @@ In summary the pre-processing results in two kinds of quality controlled sequenc
 
 * Sample and environmental data
   * 
+  * Scanned [copies of log sheets are available at PANGEA](http://store.pangaea.de/Projects/OSD_2014/)
 * ENA archived data
   * http://www.ebi.ac.uk/ena/data/view/PRJEB8682
   * as of 2014-04-30 all metagenomes,16S and 18S **raw data** from OSD protocol NPL022
