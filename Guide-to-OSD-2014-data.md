@@ -68,6 +68,31 @@ In summary the pre-processing results in two kinds of quality controlled sequenc
 * 16S/18S analysis by SILVAngs 
   * see details below
 
+## How to find the correct data at EBI
+The dataset has the distinction between 16S and 18S is in the Run alias. The ENA
+browser displays the Run title (= a short informative description) rather than
+Run alias (= a submitter provided unique name, frequently being a unique ID
+meaningful only to the submitter).
+e.g.
+ERR867761
+<RUN alias="OSD3-lgc-genomics-18S-199"
+<TITLE>Illumina MiSeq paired end sequencing; Illumina MiSeq sequencing of sample
+OSD3_2014-06-20_0m_NPL022from OSD-JUN-2014</TITLE>
+
+
+Furthermore,
+The Run ERR867760 belongs to the Experiment ERX947555
+The Run ERR867761 belongs to the Experiment ERX947554
+
+Each Experiment has it's own description, where the submitter clearly states
+which amplicon has been sequenced:
+
+http://www.ebi.ac.uk/ena/data/view/ERX947555 (marine 16S rDNA amplicon
+sequencing)
+http://www.ebi.ac.uk/ena/data/view/ERX947554 (marine 18S rDNA amplicon
+sequencing)
+
+
 ## Additional supplementary/ancillary data 
 
 We make available all other date (i.e. non-archived in public repositories) via MPI Bremen file server. 
