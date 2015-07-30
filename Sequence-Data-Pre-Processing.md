@@ -95,7 +95,7 @@ The output of the pre-processing workflow are quality-controlled datasets, ready
 
         * non-merged (used e.g. for assemblies)
 
-[All workable data sets are downloadable here](https://zarafa.mpi-bremen.de/owncloud/index.php/apps/files?dir=/Shared/mgg/OSD/analysis-data/2014/datasets/workable/)
+[All workable data sets are downloadable here](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable/)
 
 # Background
 
