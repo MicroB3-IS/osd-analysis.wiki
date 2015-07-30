@@ -155,4 +155,4 @@ The MED exports contain a taxonomy path for each sequence inside the FASTA heade
 ### V9
 * [Direct link to V9 data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/18s/lifewatch/v9)
 * [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/silva-ngs/18s/lifewatch/v9/report/osd2014_18s_v9_lifewatch-report.pdf)
-* [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/18s/lifewatch/v9/exports/med) (see [here](.#Note-on-taxonomy-paths-in-MED-exports))
+* [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/18s/lifewatch/v9/exports/med) (see [here](#Note-on-taxonomy-paths-in-MED-exports))
