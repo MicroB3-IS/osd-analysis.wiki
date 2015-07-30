@@ -134,25 +134,25 @@ The MED exports contain a taxonomy path for each sequence inside the FASTA heade
 
 * [Direct link to 16S data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2d36d9a0e44ca6860a580f9c99572c4d)
 * [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=0ac28390aded537e086224e650574773)
-* [MED-formatted fasta exports of 16S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2d36d9a0e44ca6860a580f9c99572c4d&path=/exports/med)
+* [MED-formatted fasta exports of 16S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=2d36d9a0e44ca6860a580f9c99572c4d&path=/exports/med) (please read the [note on taxonomy paths in MED exports](#note-on-taxonomy-paths-in-MED-exports))
 
 ### 18S 
 * [Direct link to 18S data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=26a3006e7eb05bb566064e21244ef116)
 * [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=590b7430d10db452959e2bf41cd3fbe5) 
-* [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=26a3006e7eb05bb566064e21244ef116&path=/exports/med)
+* [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=26a3006e7eb05bb566064e21244ef116&path=/exports/med) (please read the [note on taxonomy paths in MED exports](#note-on-taxonomy-paths-in-MED-exports))
 
 ## Analysis of **workable** 16S rDNA dataset from Australia (sequenced by RGC)
 * [Direct link to 16S data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/16s/australia)
 * [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/silva-ngs/16s/australia/report/osd2014_16s_australia-report.pdf) 
-* [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/16s/australia/exports/med)
+* [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/16s/australia/exports/med) (please read the [note on taxonomy paths in MED exports](#note-on-taxonomy-paths-in-MED-exports))
 
 ## Analysis of **workable** 18S rDNA datasets (sequenced by Lifewatch Italy)
 ### V4
 * [Direct link to V4 data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/18s/lifewatch/v4)
 * [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/silva-ngs/18s/lifewatch/v4/report/osd2014_18s_v4_lifewatch-report.pdf)
-* [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/18s/lifewatch/v4/exports/med)
+* [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/18s/lifewatch/v4/exports/med) (please read the [note on taxonomy paths in MED exports](#note-on-taxonomy-paths-in-MED-exports))
 
 ### V9
 * [Direct link to V9 data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/18s/lifewatch/v9)
 * [Details of method and overview of results](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/silva-ngs/18s/lifewatch/v9/report/osd2014_18s_v9_lifewatch-report.pdf)
-* [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/18s/lifewatch/v9/exports/med) (see [here](#Note-on-taxonomy-paths-in-MED-exports))
+* [MED-formatted fasta exports of 18S data by sample](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/silva-ngs/18s/lifewatch/v9/exports/med) (please read the [note on taxonomy paths in MED exports](#note-on-taxonomy-paths-in-MED-exports))
