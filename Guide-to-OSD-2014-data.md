@@ -61,6 +61,7 @@ In summary the pre-processing results in two kinds of quality controlled sequenc
   * as of 2014-04-30 all metagenomes,16S and 18S **raw data** from OSD protocol NPL022
   * LifeWatch 18S data still pending 
 * [All **workable data** is available here](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable) 
+* [All **raw data** are available here](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/raw)
 * Metagenome analysis by EMG based on **raw data**
   * https://www.ebi.ac.uk/metagenomics/projects/ERP009703
 * Metagenome analysis by MG-Traits based on **workable data**
@@ -115,9 +116,10 @@ You can browse and download the archived metagenomic at European Nucletide Arciv
 ### Browsing EMG data tip
 Clicking on a sample name will take you to a page where you can view and download the results of the EBI analysis pipeline (EMG) by clicking on the hyperlinks labelled "Taxonomy" or "Function" or the download icon in the "Analysis Results" column. You can also download the sequence data itself from these download pages, for example you can download the data and results for the sample identified as OSD15_2014-06-21_0m_NPL022 (ERS667653) [here](https://www.ebi.ac.uk/metagenomics/projects/ERP009703/samples/ERS667653/runs/ERR771062/results/versions/2.0#ui-id-10).
 
-## Workable datasets
+## Workable metagenomic datasets
 
-* [All **workable data** are available here](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable/metagenomes). See [pre-processing pipeline for further documentation](https://github.com/MicroB3-IS/osd-analysis/wiki/Sequence-Data-Pre-Processing)
+* [All **workable metagenome data** are available here](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable/metagenomes). 
+* See [pre-processing pipeline for further documentation](https://github.com/MicroB3-IS/osd-analysis/wiki/Sequence-Data-Pre-Processing)
 
 # Amplicon data (16/18S rDNA) Analysis by SILVAngs
 
