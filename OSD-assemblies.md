@@ -118,7 +118,7 @@ SPADES command used:
 spades.py -1 OSD1_R1_shotgun_workable.fastq.gz -2 OSD1_R2_shotgun_workable.fastq.gz -s OSD1_SR_shotgun_workable.fastq.gz -t 16 -o OSD1-spades --careful -m 100
 ```
 
-After the assembly is done we performed the same steps as described for the combined assembly.
+After the assembly is done we performed the same steps as described for the [combined assembly](https://github.com/MicroB3-IS/osd-analysis/wiki/OSD-assemblies#combined-assemblies).
 
 Files available for download:
  - All results: [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/assemblies/bySample)
