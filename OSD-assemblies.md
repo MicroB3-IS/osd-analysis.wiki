@@ -100,7 +100,7 @@ After the assembly is done we performed the following steps with the contigs > 5
 > **NOTE:** We filtered out all contigs with a mean coverage < 2.
 
 Files available for download:
- - All results [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/assemblies/coAssembly)
+ - All results: [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/assemblies/coAssembly)
  - Contigs: [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/assemblies/coAssembly/osd2014-coassembly_idba-ud.contigs.fasta.gz)
  - ORFs nucleotide: [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/assemblies/coAssembly/osd2014-coassembly_idba-ud.orfs.nt.fasta.gz)
  - ORFs aminoacid: [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/assemblies/coAssembly/osd2014-coassembly_idba-ud.orfs.aa.fasta.gz)
@@ -121,4 +121,4 @@ spades.py -1 OSD1_R1_shotgun_workable.fastq.gz -2 OSD1_R2_shotgun_workable.fastq
 After the assembly is done we performed the same steps as described for the combined assembly.
 
 Files available for download:
- - All results [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/assemblies/bySample)
+ - All results: [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/assemblies/bySample)
