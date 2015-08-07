@@ -59,9 +59,9 @@ After the assembly is done we performed the following steps with the contigs > 5
 6. Sort, index and get some statistics from the resulting BAM file
 
  ```
- ${SAM} rocksort -@ 16 -m 3 OSD2014-combined-assembly.sorted.markdup.bam OSD2014-combined-assembly.sorted.markdup.sorted
- ${SAM} index OSD2014-combined-assembly.sorted.markdup.sorted.bam
- ${SAM} flagstat OSD2014-combined-assembly.sorted.markdup.sorted.bam > OSD2014-combined-assembly.sorted.markdup.sorted.flagstat
+ samtools rocksort -@ 16 -m 3 OSD2014-combined-assembly.sorted.markdup.bam OSD2014-combined-assembly.sorted.markdup.sorted
+ samtools index OSD2014-combined-assembly.sorted.markdup.sorted.bam
+ samtools flagstat OSD2014-combined-assembly.sorted.markdup.sorted.bam > OSD2014-combined-assembly.sorted.markdup.sorted.flagstat
  ```
 7. Get mean coverage per contig with [Bedtools](https://github.com/arq5x/bedtools2) and a script from [Metassemble](https://github.com/inodb/metassemble/blob/master/scripts/validate/map/gen_contig_cov_per_bam_table.py)
 
@@ -72,7 +72,7 @@ After the assembly is done we performed the following steps with the contigs > 5
 8. Perform gene prediction with [Prodigal](https://github.com/hyattpd/prodigal/)
 
  ```
- ${PROD} -q -i OSD2014-combined-assembly.fa -a OSD2014-combined-assembly.aa.fasta -d OSD2014-combined-assembly.nt.fasta -p meta -o OSD2014-combined-assembly.gff -f gff
+ prodigal -q -i OSD2014-combined-assembly.fa -a OSD2014-combined-assembly.aa.fasta -d OSD2014-combined-assembly.nt.fasta -p meta -o OSD2014-combined-assembly.gff -f gff
  ```
 9. Convert gff output from Prodigal to bed format with [Bedops](https://github.com/bedops/bedops)
  ```
