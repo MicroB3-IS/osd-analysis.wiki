@@ -108,7 +108,7 @@ Files available for download:
 
  
 ## Individual assemblies
-For the individual assemblies we used the [OSD non-merged workable dataset] (https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable/metagenomes/non-merged) for all OSD samples. We ran three different assemblers [IDBA-UD](http://bioinformatics.oxfordjournals.org/content/28/11/1420.full), RAY and [SPADES](http://online.liebertpub.com/doi/abs/10.1089/cmb.2012.0021). After analysing the results we chose the SPADES assembly.
+For the individual assemblies we used the [OSD non-merged workable dataset] (https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable/metagenomes/non-merged) for all OSD samples. We ran three different assemblers [IDBA-UD](http://bioinformatics.oxfordjournals.org/content/28/11/1420.full), [RAY](http://www.genomebiology.com/2012/13/12/R122) and [SPADES](http://online.liebertpub.com/doi/abs/10.1089/cmb.2012.0021). After analysing the results we chose the SPADES assembly.
 
 > **TODO:** Add results page
 
