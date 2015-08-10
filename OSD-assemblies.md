@@ -1,7 +1,7 @@
 The OSD analysis group provides two different kind of assemblies. One individual assembly for each one of the OSD metagenomes and one combined assembly with all OSD metagenomes.
 
 ## Combined assemblies
-For the combined assemblies we used the [OSD non-merged workable dataset] (https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable/metagenomes/non-merged) for all OSD samples. We combined all reads (paired-ends and single-ends) and ran two different assemblers [IDBA-UD](http://bioinformatics.oxfordjournals.org/content/28/11/1420.full), [RAY](http://www.genomebiology.com/2012/13/12/R122) and [MEGAHIT](http://bioinformatics.oxfordjournals.org/content/31/10/1674). After analysing the results we chose the IDBA-UD assembly.
+For the combined assemblies we used the [OSD non-merged workable dataset] (https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable/metagenomes/non-merged) for all OSD samples. We combined all reads (paired-ends and single-ends) and ran three different assemblers [IDBA-UD](http://bioinformatics.oxfordjournals.org/content/28/11/1420.full), [RAY](http://www.genomebiology.com/2012/13/12/R122) and [MEGAHIT](http://bioinformatics.oxfordjournals.org/content/31/10/1674). After analysing the results we chose the IDBA-UD assembly.
 
 > **TODO:** Add results page
 
