@@ -112,19 +112,21 @@ You can browse and download the archived metagenomic at European Nucletide Arciv
 * Based on the *raw datasets* as archived at ENA, the EMG pipeline analyzed all metagenomes:
   * You can browse the EMG results here: https://www.ebi.ac.uk/metagenomics/projects/ERP009703/
 
+## Workable metagenomic datasets
+* [All **workable metagenome data** are available here](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable/metagenomes). 
+* See [pre-processing pipeline for further documentation](https://github.com/MicroB3-IS/osd-analysis/wiki/Sequence-Data-Pre-Processing)
 
 ### Browsing EMG data tip
 Clicking on a sample name will take you to a page where you can view and download the results of the EBI analysis pipeline (EMG) by clicking on the hyperlinks labelled "Taxonomy" or "Function" or the download icon in the "Analysis Results" column. You can also download the sequence data itself from these download pages, for example you can download the data and results for the sample identified as OSD15_2014-06-21_0m_NPL022 (ERS667653) [here](https://www.ebi.ac.uk/metagenomics/projects/ERP009703/samples/ERS667653/runs/ERR771062/results/versions/2.0#ui-id-10).
+
+## Assemblies
+* See the [OSD assemblies page](OSD-assemblies)
 
 ## EMG 16/18S rDNA analysis
 We analysed the rDNA sequences identified by the EMG pipeline through [SILVAngs](https://www.arb-silva.de/ngs/) and in addition we identified the rDNAs on the EMG derived dataset using the [SINA aligner](https://www.arb-silva.de/aligner/) and [SILVAngs](https://www.arb-silva.de/ngs/).
 
 - [Direct link to EMG data analysed with SILVAngs](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/emg/silva-ngs/rRNASelector) 
 - [Direct link to EMG data screened with SINA aligner and analysed with SILVAngs](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/emg/silva-ngs/SINA)
-## Workable metagenomic datasets
-
-* [All **workable metagenome data** are available here](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable/metagenomes). 
-* See [pre-processing pipeline for further documentation](https://github.com/MicroB3-IS/osd-analysis/wiki/Sequence-Data-Pre-Processing)
 
 # Amplicon data (16/18S rDNA) Analysis by SILVAngs
 
