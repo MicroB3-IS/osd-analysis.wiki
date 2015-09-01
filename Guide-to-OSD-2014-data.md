@@ -59,7 +59,7 @@ In summary the pre-processing results in two kinds of quality controlled sequenc
 * ENA archived data
   * http://www.ebi.ac.uk/ena/data/view/PRJEB8682
   * as of 2014-04-30 all metagenomes,16S and 18S **raw data** from OSD protocol NPL022
-  * LifeWatch 18S data still pending 
+  * LifeWatch 18S available (see below), archiving at ENA pending 
 * [All **workable data** is available here](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable) 
 * [All **raw data** are available here](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/raw)
 * Metagenome analysis by EMG based on **raw data**
