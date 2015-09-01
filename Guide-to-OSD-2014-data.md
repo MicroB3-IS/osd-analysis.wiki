@@ -54,7 +54,7 @@ In summary the pre-processing results in two kinds of quality controlled sequenc
 ## Data Deposited in public archives and available and web sites
 
 * Sample and environmental data
-  * 
+  * [All environmental data](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/samples/OSD2014-env_data-2015-09-01.csv) CSV with '|' (pipe) as delimiter 
   * Scanned [copies of log sheets are available at PANGEA](http://store.pangaea.de/Projects/OSD_2014/)
 * ENA archived data
   * http://www.ebi.ac.uk/ena/data/view/PRJEB8682
