@@ -23,6 +23,9 @@ This resulted
 
 [Details about protocols NPL022 and NE08 are in the OSD Handbook](http://www.microb3.eu/sites/default/files/osd/OSD_Handbook_v2.0.pdf)
 
+[Material and Methods for "OSD 2014 - from sampling to sequencing" can be downloaded here]
+(https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=197f3121713d64e22ecc903ee8ecfcc7)
+
 Please note that we have different sequencing centers who did sequencing:
 
 1. LGC Genomics (shorthand: lgc), our main sequencing center who did metagenomes and 16/18S from protocol NPL022
