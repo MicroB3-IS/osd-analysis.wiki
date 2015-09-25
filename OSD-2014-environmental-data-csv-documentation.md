@@ -16,8 +16,8 @@ Each field is separated by pipe symbol `|`.
 ### osd_id
 
 For brevity the values of this column just contain the number part of
-the osd sampling site identifier (OSD id) from the OSD Registry. The
-full OSD id is prefixed with `OSD` e.g. number 70 becomes `OSD70`.
+the osd sampling site identifier (OSD id) from the OSD Registry. To derive the
+full OSD id just prefix each number with `OSD` e.g. number 70 then becomes `OSD70`.
 
 ### label
 
@@ -184,12 +184,12 @@ The textual representation of a biome term. All terms are taken from
 ### biome_id
 
 For brevity the values of this column just contains the number part of
-the ENVO identifier of an biome related term in column `biome`. The
-full ENVO id is prefixed with `ENVO` e.g. number `00000447` becomes
+the ENVO identifier of an biome related term in column `biome`. To derive the
+full ENVO identifier just prefix the number with `ENVO` e.g. number `00000447` then becomes
 `ENVO:00000447`. See
 [ENVO Readme for more details](https://github.com/EnvironmentOntology/envo/blob/5995bc9d0ecaf4247616da2f3d1f51e04800fedb/src/envo/README.txt).
 
-One can also choose to create ENVO term references by prefixing it with
+One can also choose to create ENVO term purl references by prefixing it with
 `http://purl.obolibrary.org/obo/ENVO_'
 e.g. http://purl.obolibrary.org/obo/ENVO_00000447
 
