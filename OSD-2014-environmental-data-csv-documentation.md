@@ -15,9 +15,9 @@ Each field is separated by pipe symbol `|`.
 
 ### osd_id
 
-For brevity the values of this column just contain the number part of
-the osd sampling site identifier (OSD id) from the OSD Registry. To derive the
-full OSD id just prefix each number with `OSD` e.g. number 70 then becomes `OSD70`.
+For brevity the values of this column contain only the number part of
+the OSD sampling site identifier (OSD id) from the OSD Registry. To derive the
+full OSD identifier just prefix each number with `OSD` e.g. number 70 then becomes `OSD70`.
 
 ### label
 
@@ -54,12 +54,12 @@ corresponding BioSample accession number.
 
 ## Geographic localization and time
 
-All geographic coordinates of the actual site where an OSD Sample was
-taken are given in WGS 84 decimal degrees. `start_lat` and `start_lon`
+All geographic coordinates of the actual site where an OSD sample was
+collected are given in WGS 84 decimal degrees. `start_lat` and `start_lon`
 refer to the location where the actual sampling started and `stop_lat`
 and `stop_lon` refer to the location where the sampling
 stopped. Therefore, `stop_lat` and `stop_lon` only differ from
-`start_lat` and `start_lon` if sampling was done a a moving platform
+`start_lat` and `start_lon` if sampling was done on a moving platform
 (like e.g. a research vessel) and the difference was recorded. In most
 cases there is no difference.
 
