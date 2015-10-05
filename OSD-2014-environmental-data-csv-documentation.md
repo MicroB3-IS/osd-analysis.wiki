@@ -3,6 +3,8 @@
 This page documents the syntactic structure and content of
 the OSD 2014 environmental data of [this CSV file.](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/samples/OSD2014-env_data-2015-09-01.csv)
 
+Note that this repository contains an R script which imports this data into an R session and performs some basic pre-processing to ready it for analysis. View the script [here](https://github.com/MicroB3-IS/osd-analysis/blob/master/contextualData/import_contextual_data.R)
+
 ## Syntax
 
 This CSV is UTF-8 encoded and has a header row.
@@ -192,6 +194,8 @@ full ENVO identifier just prefix the number with `ENVO` e.g. number `00000447` t
 One can also choose to create ENVO term purl references by prefixing it with
 `http://purl.obolibrary.org/obo/ENVO_'
 e.g. http://purl.obolibrary.org/obo/ENVO_00000447
+
+The R script which imports and prepares this data for analysis (noted above, available [here](https://github.com/MicroB3-IS/osd-analysis/blob/master/contextualData/import_contextual_data.R)), expands the truncated identifiers into PURLs.
 
 ### feature
 
