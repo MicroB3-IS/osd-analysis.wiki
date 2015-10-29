@@ -1,7 +1,7 @@
 # Overview
 
 This page documents the syntactic structure and content of
-the OSD 2014 environmental data of [this CSV file.](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/samples/OSD2014-env_data-2015-09-01.csv)
+the OSD 2014 environmental data of [this CSV file.](https://owncloud.mpi-bremen.de/index.php/s/eaB3ChiDG6i9C6M/download?path=%2F2014%2Fsamples&files=OSD2014-env_data-2015-09-01.csv)
 
 Note that this repository contains an R script which imports this data into an R session and performs some basic pre-processing to ready it for analysis. View the script [here](https://github.com/MicroB3-IS/osd-analysis/blob/master/contextualData/import_contextual_data.R)
 
