@@ -4,7 +4,7 @@ The OSD analysis group provides two different kind of assemblies.
 
 ## Combined assemblies
 
-For the combined assemblies we used the [OSD non-merged workable dataset] (https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable/metagenomes/non-merged) for all OSD samples. We combined all reads (paired-ends and single-ends) and ran three different assemblers [IDBA-UD](http://bioinformatics.oxfordjournals.org/content/28/11/1420.full), [RAY](http://www.genomebiology.com/2012/13/12/R122) and [MEGAHIT](http://bioinformatics.oxfordjournals.org/content/31/10/1674). After analyzing the results we chose the IDBA-UD assembly.
+For the combined assemblies we used the [OSD non-merged workable dataset] (https://owncloud.mpi-bremen.de/index.php/s/eaB3ChiDG6i9C6M?path=/2014/datasets/workable/metagenomes/non-merged) for all OSD samples. We combined all reads (paired-ends and single-ends) and ran three different assemblers [IDBA-UD](http://bioinformatics.oxfordjournals.org/content/28/11/1420.full), [RAY](http://www.genomebiology.com/2012/13/12/R122) and [MEGAHIT](http://bioinformatics.oxfordjournals.org/content/31/10/1674). After analyzing the results we chose the IDBA-UD assembly.
 
 > **TODO:** Add results page
 
@@ -103,15 +103,15 @@ After the assembly is done, we performed the following steps with the contigs > 
 > **NOTE:** We filtered out all contigs with a mean coverage < 2.
 
 Files available for download:
- - All results: [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/assemblies/coAssembly)
- - Contigs: [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/assemblies/coAssembly/osd2014-coassembly_idba-ud.contigs.fasta.gz)
- - ORFs nucleotide: [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/assemblies/coAssembly/osd2014-coassembly_idba-ud.orfs.nt.fasta.gz)
- - ORFs aminoacid: [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/assemblies/coAssembly/osd2014-coassembly_idba-ud.orfs.aa.fasta.gz)
- - ORF mean coverage: [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&download&path=/assemblies/coAssembly/osd2014-coassembly_idba-ud.orfs.coverage.txt.gz)
+ - All results: [Link](https://owncloud.mpi-bremen.de/index.php/s/eaB3ChiDG6i9C6M?path=/2014/assemblies/coAssembly)
+ - Contigs: [Link](https://owncloud.mpi-bremen.de/index.php/s/eaB3ChiDG6i9C6M?path=/2014/assemblies/coAssembly/osd2014-coassembly_idba-ud.contigs.fasta.gz)
+ - ORFs nucleotide: [Link](https://owncloud.mpi-bremen.de/index.php/s/eaB3ChiDG6i9C6M?path=/2014/assemblies/coAssembly/osd2014-coassembly_idba-ud.orfs.nt.fasta.gz)
+ - ORFs aminoacid: [Link](https://owncloud.mpi-bremen.de/index.php/s/eaB3ChiDG6i9C6M?path=/2014/assemblies/coAssembly/osd2014-coassembly_idba-ud.orfs.aa.fasta.gz)
+ - ORF mean coverage: [Link](https://owncloud.mpi-bremen.de/index.php/s/eaB3ChiDG6i9C6M?path=/2014/assemblies/coAssembly/osd2014-coassembly_idba-ud.orfs.coverage.txt.gz)
 
  
 ## Individual assemblies
-For the individual assemblies we used the [OSD non-merged workable dataset] (https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/datasets/workable/metagenomes/non-merged) for all OSD samples. We ran three different assemblers [IDBA-UD](http://bioinformatics.oxfordjournals.org/content/28/11/1420.full), [RAY](http://www.genomebiology.com/2012/13/12/R122) and [SPADES](http://online.liebertpub.com/doi/abs/10.1089/cmb.2012.0021). After analysing the results we chose the SPADES assembly.
+For the individual assemblies we used the [OSD non-merged workable dataset] (https://owncloud.mpi-bremen.de/index.php/s/eaB3ChiDG6i9C6M?path=/2014/datasets/workable/metagenomes/non-merged) for all OSD samples. We ran three different assemblers [IDBA-UD](http://bioinformatics.oxfordjournals.org/content/28/11/1420.full), [RAY](http://www.genomebiology.com/2012/13/12/R122) and [SPADES](http://online.liebertpub.com/doi/abs/10.1089/cmb.2012.0021). After analyzing the results we chose the SPADES assembly.
 
 > **TODO:** Add results page
 
@@ -123,5 +123,5 @@ spades.py -1 OSD1_R1_shotgun_workable.fastq.gz -2 OSD1_R2_shotgun_workable.fastq
 
 After the assembly is done we performed the same steps as described for the [combined assembly](https://github.com/MicroB3-IS/osd-analysis/wiki/OSD-assemblies#combined-assemblies).
 
-Files available for download:
- - All results: [Link](https://zarafa.mpi-bremen.de/owncloud/public.php?service=files&t=f0e297f451b9944b32f4b2366c74cde3&path=/assemblies/bySample)
+Files per sample available for download:
+ - All results: [Link](https://owncloud.mpi-bremen.de/index.php/s/eaB3ChiDG6i9C6M?path=/2014/assemblies/bySample)
