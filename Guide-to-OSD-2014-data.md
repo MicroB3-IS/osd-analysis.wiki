@@ -79,6 +79,12 @@ In summary the pre-processing results in two kinds of quality controlled sequenc
 * 16S/18S analysis by SILVAngs 
   * see details below
 
+## Mapping between OSD metadata and ENA RUNs
+
+The [OSD 2014 Environmental Metadata](https://owncloud.mpi-bremen.de/index.php/s/eaB3ChiDG6i9C6M/download?path=%2F2014%2Fsamples&&files=OSD2014_environmental_metadata_2015-11-17.csv) includes a columns named ``osd_label``.
+
+[Here you can find a file](https://owncloud.mpi-bremen.de/index.php/s/eaB3ChiDG6i9C6M/download?path=%2F2014%2Femg&files=OSDlabel-to-ENArun-2015-11-19.tsv)  which maps these ``osd_label``s to the respective ENA RUN identifiers.
+
 ## How to find the correct data at EBI
 The dataset has the distinction between 16S and 18S is in the Run alias. The ENA
 browser displays the Run title (= a short informative description) rather than
