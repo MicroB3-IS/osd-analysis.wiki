@@ -1,7 +1,7 @@
 # Overview
 
 This page documents the syntactic structure and content of
-the OSD 2014 environmental data of [this CSV file.](http://mb3is.megx.net/osd-files?download&path=/2014/samples&files=OSD2014_environmental_metadata_2015-11-17.csv)
+the OSD 2014 environmental data of [this CSV file.](http://mb3is.megx.net/osd-files/download?path=/2014/samples&files=OSD2014_environmental_metadata_2015-11-17.csv)
 
 Note that this repository contains an R script which imports this data into an R session and performs some basic pre-processing to ready it for analysis. View the script [here](https://github.com/MicroB3-IS/osd-analysis/blob/master/contextualData/import_contextual_data.R)
 
