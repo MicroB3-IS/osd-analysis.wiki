@@ -95,7 +95,7 @@ The output of the pre-processing workflow are quality-controlled datasets, ready
 
         * non-merged (used e.g. for assemblies)
 
-[All workable data sets are downloadable here](https://owncloud.mpi-bremen.de/index.php/s/eaB3ChiDG6i9C6M?path=/2014/datasets/workable/)
+[All workable data sets are downloadable here](http://mb3is.megx.net/osd-files?path=/2014/datasets/workable/)
 
 # Background
 
