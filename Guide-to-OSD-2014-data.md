@@ -148,6 +148,8 @@ We analysed the rDNA sequences identified by the EMG pipeline through [SILVAngs]
 
 # Amplicon data (16/18S rDNA) Analysis by SILVAngs
 
+**NB: One of the cluster/OTU files in the SILVAngs 'exports' folders contains the wrong sequences. Please refer to [issue #27](https://github.com/MicroB3-IS/osd-analysis/issues/27) for a detailed explanation.**
+
 Main analysis was done using SILVAngs pipeline on the **workable sequence data** set. SILVA taxonomy version 119.1 was used for all 16S datasets and version 119 for all 18S datasets - the differences are very minor and can be viewed [here](http://www.arb-silva.de/fileadmin/silva_databases/release_119_1/tax_slv_ssu_nr_119.1.diff).
 
 The analysis was done for the sequence data as obtained from LGC, LifeWatch and Australia.
@@ -159,28 +161,37 @@ The MED exports contain a taxonomy path for each sequence inside the FASTA heade
 ## Analysis of **workable** 16S/18S rDNA from main sequence data set (by LGC)
 
 ### 16S 
+**NB: One of the cluster/OTU files in the SILVAngs 'exports' folders contains the wrong sequences. Please refer to [issue #27](https://github.com/MicroB3-IS/osd-analysis/issues/27) for a detailed explanation.**
 
 * [Direct link to 16S data](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/16s/lgc)
 * [Details of method and overview of results](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/16s/lgc/report)
 * [MED-formatted fasta exports of 16S data by sample](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/16s/lgc/exports/med) (please read the [note on taxonomy paths in MED exports](#note-on-taxonomy-paths-in-med-exports))
 
-### 18S 
+### 18S
+**NB: One of the cluster/OTU files in the SILVAngs 'exports' folders contains the wrong sequences. Please refer to [issue #27](https://github.com/MicroB3-IS/osd-analysis/issues/27) for a detailed explanation.**
+
 * [Direct link to 18S data](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/18s/lgc)
 * [Details of method and overview of results](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/18s/lgc/report) 
 * [MED-formatted fasta exports of 18S data by sample](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/18s/lgc/exports/med) (please read the [note on taxonomy paths in MED exports](#note-on-taxonomy-paths-in-med-exports))
 
 ## Analysis of **workable** 16S rDNA dataset from Australia (sequenced by RGC)
+**NB: One of the cluster/OTU files in the SILVAngs 'exports' folders contains the wrong sequences. Please refer to [issue #27](https://github.com/MicroB3-IS/osd-analysis/issues/27) for a detailed explanation.**
+
 * [Direct link to 16S data](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/16s/australia)
 * [Details of method and overview of results](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/16s/australia/report/osd2014_16s_australia-report.pdf) 
 * [MED-formatted fasta exports of 18S data by sample](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/16s/australia/exports/med) (please read the [note on taxonomy paths in MED exports](#note-on-taxonomy-paths-in-med-exports))
 
 ## Analysis of **workable** 18S rDNA datasets (sequenced by Lifewatch Italy)
 ### V4
+**NB: One of the cluster/OTU files in the SILVAngs 'exports' folders contains the wrong sequences. Please refer to [issue #27](https://github.com/MicroB3-IS/osd-analysis/issues/27) for a detailed explanation.**
+
 * [Direct link to V4 data](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/18s/lifewatch/v4)
 * [Details of method and overview of results](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/18s/lifewatch/v4/report/osd2014_18s_v4_lifewatch-report.pdf)
 * [MED-formatted fasta exports of 18S data by sample](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/18s/lifewatch/v4/exports/med) (please read the [note on taxonomy paths in MED exports](#note-on-taxonomy-paths-in-med-exports))
 
 ### V9
+**NB: One of the cluster/OTU files in the SILVAngs 'exports' folders contains the wrong sequences. Please refer to [issue #27](https://github.com/MicroB3-IS/osd-analysis/issues/27) for a detailed explanation.**
+
 * [Direct link to V9 data](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/18s/lifewatch/v9)
 * [Details of method and overview of results](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/18s/lifewatch/v9/report/osd2014_18s_v9_lifewatch-report.pdf)
 * [MED-formatted fasta exports of 18S data by sample](http://mb3is.megx.net/osd-files?path=/2014/silva-ngs/18s/lifewatch/v9/exports/med) (please read the [note on taxonomy paths in MED exports](#note-on-taxonomy-paths-in-med-exports))
