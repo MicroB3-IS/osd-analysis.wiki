@@ -1,4 +1,4 @@
-Welcome to the osd-analysis wiki!
+# Welcome to the OSD community Analysis Collaboration Pages
 
 Here we document all about the analysis efforts done with [Ocean Sampling Day](http://www.oceansamplingday.org) data.
 
