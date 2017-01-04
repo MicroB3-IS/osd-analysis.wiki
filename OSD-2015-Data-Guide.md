@@ -23,23 +23,57 @@ In 2015 we started using a new primer pair, designated "alma-alma" (to be distin
 ## 16S
 * OSD 2015 (alma-alma)
 * MYOSD 2015 (alma-alma)
-* OSD 2014 (alma-alma) - re-sequencing of the OSD 2014 samples with the new primer pair for comparability
+* OSD 2014 (alma-alma) - re-sequencing of the OSD 2014 16S samples with the alma-alma primer pair for comparability
 
 ## 18S
 * OSD 2015 (osd-osd)
 
 ## Technical samples
-Several Blanks, a staggered community and a even community samples were sequenced with 16S alma-alma and osd-osd primers as controls.
+Several Blanks, a staggered community and an even community samples were sequenced with 16S alma-alma and osd-osd primers as controls.
 
-**NOTE:** The technical samples were include in some (but not all) SILVAngs analyses. PLease consult the section SILVAngs Analysis for more detail.
+* Blanks - samples labelled OSD201, OSD202, OSD204, OSD205, OSD206, OSD207, OSD209 are blanks. **IMPORTANT NOTE:** Sample OSD203 was sent as a blank to the sequencing center but the results (e.g. SILVAngs analysis) we got suggest the labels were mixed up and this is now a valid water sample, but unfortunately we cannot trace back which water sample that might be. The sample is available in all datasets and is included in the [SILVAngs Analysis](#SILVAngs Analysis).
+
+* Even and staggered communities
+|sample label|community|
+| --- | --- | 
+| TEC0_2015-06_1_16S_osd-osd | evencom |
+| TEC0_2015-06_2_16S_osd-osd | stagcom |
+| TEC0_2015-06_1_16S_alma-alma | blank |
+| TEC0_2015-06_2_16S_alma-alma | DNA Kit |
+| TEC0_2015-06_3_16S_alma-alma | DNA Kit |
+| TEC0_2015-06_4_16S_alma-alma | DNA Kit |
+
+
+**NOTE:** The technical samples (labelled 'TEC0_...') were include in some (but not all) SILVAngs analyses. Please consult the section [SILVAngs Analysis](#SILVAngs Analysis) for more detail.
+
+## Sample labeling
+All samples described here are labelled using a new labeling scheme, which is independent of the sample metadata, and therefore different from the labeling in the 2014. The reason is that in 2014 we experienced a lot of metadata changes which happened after the sequence data was already pre-processed and even analysed, which made correcting the labels extremely difficult. Once the metadata for 2015 is finally curated we will provide a mapping between the new and the old label scheme.
+The new labeling scheme is as follows
+`${campaign_name}${site_id|kit_number}_${campaign_date}_${artificial_number}_${dataset_name}_${primer_pair_name}`
+
+Where:
+* **campaign_name** is one of:
+ * OSD
+ * MYOSD
+* **site_id** is the stable OSD site id or the MYOSD kit number
+* **campaign_date** is the date of campaign in the format 'YYYY-MM' (e.g. 2015-06)
+* **artificial_number** is counting samples from the same campaign site on the same campaign_date and starts with 1
+* **dataset_name** is one of
+ * 18S for 18S sequence data
+ * 16S for 16S sequence data
+* **primer_pair_name** is the designation of the primer pair (see section [Primers](#Primers)); one of:
+ * osd-osd
+ * alma-alma
+
+**NOTE:** Minor deviations from the scheme are possible in some file names and SILVAngs analysis results. This means that additional information might be included in the sample lables, for example '16S/18S' notation or 'qc.filt' suffix (denoting quality filtering and additional length filtering, see [Sequence Data Pre Processing](Sequence Data Pre Processing) ).
 
 # Sequence data
 ## Access
 All sequence datasets (both raw and workable) are available here:
-* OSD 2015 16S alma-alma: [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fdatasets%2Fraw%2Frdna%2Falma-alma) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fdatasets%2Fworkable%2Frdna%2Falma-alma)
-* MyOSD 2015 16S alma-alma: [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fmyosd%2Fdatasets%2Fraw%2Frdna%2Falma-alma) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fmyosd%2Fdatasets%2Fworkable%2Frdna)
-* OSD 2015 18S osd-osd: [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fdatasets%2Fraw%2Frdna%2Fosd-osd) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fdatasets%2Fworkable%2Frdna%2Fosd-osd)
-* OSD 2014 16S alma-alma: [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2014%2Fosd2014_alma-alma%2Fdatasets%2Fraw%2Frdna) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2014%2Fosd2014_alma-alma%2Fdatasets%2Fworkable%2Frdna)
+* OSD 2015 16S alma-alma (147 samples): [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fdatasets%2Fraw%2Frdna%2Falma-alma) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fdatasets%2Fworkable%2Frdna%2Falma-alma)
+* MyOSD 2015 16S alma-alma (167 samples): [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fmyosd%2Fdatasets%2Fraw%2Frdna%2Falma-alma) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fmyosd%2Fdatasets%2Fworkable%2Frdna)
+* OSD 2015 18S osd-osd (139 samples): [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fdatasets%2Fraw%2Frdna%2Fosd-osd) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fdatasets%2Fworkable%2Frdna%2Fosd-osd)
+* OSD 2014 16S alma-alma (162 samples): [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2014%2Fosd2014_alma-alma%2Fdatasets%2Fraw%2Frdna) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2014%2Fosd2014_alma-alma%2Fdatasets%2Fworkable%2Frdna)
 * Technical samples: [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Ftechnical%2Fraw%2Frdna) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Ftechnical%2Fworkable%2Frdna)
 
 All sequence data will be submitted for long-term archival to the [European Nucleotide Archive (ENA)](http://www.ebi.ac.uk/ena/) (see ENA umbrella project [PRJEB5129](http://www.ebi.ac.uk/ena/data/view/PRJEB5129) and/or [OSD 2014 Data Guide](OSD 2014 Data Guide)), once the manual curation of the contextual data is finalized (see section [Contextual Data](#Contextual Data) for more detail).
