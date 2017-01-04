@@ -7,7 +7,18 @@ After reading this guide, you should:
 * be able to correctly use and interpret the data 
 
 # Overview of Datasets
-In 2015 we started using a new primer pair, designated "alma-alma" (to be distinguished from the original, designated "osd-osd").
+
+## Primers
+In 2015 we started using a new primer pair, designated "alma-alma" (to be distinguished from the original, designated "osd-osd"). An overview table is available below.
+
+| ribosomal subunit | designation | direction | label | sequence |
+| :--- | :--- | :--- | :--- | :--- |
+| 18S | osd | forward | TAReuk454FWD1 | 5′-CCAGCASCYGCGGTAATTCC-3′ |
+| 18S | osd | reverse | TAReukREV3_modified | 5'-ACTTTCGTTCTTGATYRATGA-3' |
+| 16S | alma | forward | 515F-Y | 5'-GTGYCAGCMGCCGCGGTAA-3' |
+| 16S | alma | reverse | 926R | 5'-CCGYCAATTYMTTTRAGTTT-3' |
+| 16S | osd | forward | 515F | 5'-GTGCCAGCMGCCGCGGTAA-3' |
+| 16S | osd | reverse | 806R | 5'-GGACTACHVGGGTWTCTAAT-3' | 
 
 ## 16S
 * OSD 2015 (alma-alma)
