@@ -31,7 +31,9 @@ In 2015 we started using a new primer pair, designated "alma-alma" (to be distin
 ## Technical samples
 Several Blanks, a staggered community and an even community samples were sequenced with 16S alma-alma and osd-osd primers as controls.
 
-* Blanks - samples labelled OSD201, OSD202, OSD204, OSD205, OSD206, OSD207, OSD209 are blanks. **IMPORTANT NOTE:** Sample OSD203 was sent as a blank to the sequencing center but the results (e.g. SILVAngs analysis) we got suggest the labels were mixed up and this is now a valid water sample, but unfortunately we cannot trace back which water sample that might be. The sample is available in all datasets and is included in the [SILVAngs Analysis](#SILVAngs Analysis).
+* Blanks - samples labelled OSD201, OSD202, OSD203, OSD204, OSD205, OSD206, OSD207, OSD209 are blanks.
+ * The DNA extractions were done using eight DNA extraction kits. For each kit one extraction was done on sterile water to ensure the kit was not contaminated.
+ * **IMPORTANT NOTE:** Sample OSD203 was sent as a blank to the sequencing center but the results (e.g. SILVAngs analysis) we got suggest the labels were mixed up and this is now a valid water sample, but unfortunately we cannot trace back which water sample that might be. The sample is available in all datasets and is included in the [SILVAngs Analysis](#SILVAngs Analysis).
 
 * Even and staggered communities
 
