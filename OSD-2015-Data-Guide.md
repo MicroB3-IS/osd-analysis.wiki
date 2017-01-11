@@ -9,7 +9,7 @@ After reading this guide, you should:
 # Overview of Datasets
 
 ## Primers
-In 2015 we started using a new primer pair, designated **alma-alma** (to be distinguished from the original, designated **osd-osd**). The **osd-osd** primer pair is the same as the one used by the [Human Microbiome Project](http://www.earthmicrobiome.org). For more details, please see their [16S Illumina Amplicon Protocol](http://www.earthmicrobiome.org/emp-standard-protocols/16s/).
+In 2015 we started using a new primer pair, designated **alma-alma** (to be distinguished from the original, designated **osd-osd**). The **osd-osd** primer pair is the same as the one used by the [Earth Microbiome Project](http://www.earthmicrobiome.org). For more details, please see their [16S Illumina Amplicon Protocol](http://www.earthmicrobiome.org/emp-standard-protocols/16s/).
 * The alma-alma primer pair is described in [Parada et al., 2016](https://dx.doi.org/10.1111/1462-2920.13023).An overview table is available below.
 
 | ribosomal subunit | designation | direction | label | sequence |
