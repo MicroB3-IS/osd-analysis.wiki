@@ -9,25 +9,24 @@ After reading this guide, you should:
 # Overview of Datasets
 
 ## Primers
-In 2015 we started using a new primer pair, designated **alma-alma** (to be distinguished from the original, designated **osd-osd**). The **osd-osd** primer pair is the same as the one used by the [Earth Microbiome Project](http://www.earthmicrobiome.org). For more details, please see their [16S Illumina Amplicon Protocol](http://www.earthmicrobiome.org/emp-standard-protocols/16s/).
-* The alma-alma primer pair is described in [Parada et al., 2016](https://dx.doi.org/10.1111/1462-2920.13023).An overview table is available below.
+In 2015 we started using a new primer pair, designated **alma-alma** (to be distinguished from the original, designated **osd-osd**). The **osd-osd** primer pair is described in [Caporaso et al., 2012](https://dx.doi.org/10.1038/ismej.2012.8). The alma-alma primer pair is described in [Parada et al., 2016](https://dx.doi.org/10.1111/1462-2920.13023). An overview table is available below.
+
 
 | ribosomal subunit | designation | direction | label | sequence |
 | :--- | :--- | :--- | :--- | :--- |
-| 18S | osd | forward | TAReuk454FWD1 | 5′-CCAGCASCYGCGGTAATTCC-3′ |
-| 18S | osd | reverse | TAReukREV3_modified | 5'-ACTTTCGTTCTTGATYRATGA-3' |
 | 16S | alma | forward | 515F-Y | 5'-GTGYCAGCMGCCGCGGTAA-3' |
 | 16S | alma | reverse | 926R | 5'-CCGYCAATTYMTTTRAGTTT-3' |
 | 16S | osd | forward | 515F | 5'-GTGCCAGCMGCCGCGGTAA-3' |
 | 16S | osd | reverse | 806R | 5'-GGACTACHVGGGTWTCTAAT-3' | 
-
-
+| 18S | osd | forward | TAReuk454FWD1 | 5′-CCAGCASCYGCGGTAATTCC-3′ |
+| 18S | osd | reverse | TAReukREV3_modified | 5'-ACTTTCGTTCTTGATYRATGA-3' |
+          
 ## 16S datasets
 * OSD 2015 (alma-alma)
 * MYOSD 2015 (alma-alma)
 * OSD 2014 (alma-alma) - re-sequencing of the OSD 2014 16S samples with the alma-alma primer pair for comparability
 
-## 18S datsets
+## 18S datasets
 * OSD 2015 (osd-osd)
 
 ## Technical samples
@@ -70,7 +69,7 @@ Where:
  * osd-osd
  * alma-alma
 
-**NOTE:** Minor deviations from the scheme are possible in some file names and SILVAngs analysis results. This means that additional information might be included in the sample lables, for example '16S/18S' notation or 'qc.filt' suffix (denoting quality filtering and additional length filtering, see [Sequence Data Pre Processing](Sequence Data Pre Processing) ).
+**NOTE:** Minor deviations from the scheme are possible in some file names and SILVAngs analysis results. This means that additional information might be included in the sample labels, for example '16S/18S' notation or 'qc.filt' suffix (denoting quality filtering and additional length filtering, see [Sequence Data Pre Processing](Sequence Data Pre Processing) ).
 
 # Sequence data
 ## Access
