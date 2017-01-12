@@ -9,17 +9,16 @@ After reading this guide, you should:
 # Overview of Datasets
 
 ## Primers
-In 2015 we started using a new primer pair, designated **alma-alma** (to be distinguished from the original, designated **osd-osd**). The **osd-osd** primer pair is described in [Caporaso et al., 2012](https://dx.doi.org/10.1038/ismej.2012.8). The alma-alma primer pair is described in [Parada et al., 2016](https://dx.doi.org/10.1111/1462-2920.13023). An overview table is available below.
+In 2015 we started using a new primer pair, designated **alma-alma** (to be distinguished from the original, designated **osd-osd**). The 16S **osd-osd** primer pair is described in [Caporaso et al., 2012](https://dx.doi.org/10.1038/ismej.2012.8) (see Supplementary Material). The 16S **alma-alma** primer pair is described in [Parada et al., 2016](https://dx.doi.org/10.1111/1462-2920.13023). The 18S **osd-osd** primer pair is based on [Stoeck et al., 2010](10.1111/j.1365-294X.2009.04480.x) -  **PLEASE NOTE** the sequence of the reverse primer was modified by adding an extra TGA triplet at the 3' end. An overview table is available below.
 
-
-| ribosomal subunit | designation | direction | label | sequence |
-| :--- | :--- | :--- | :--- | :--- |
-| 16S | alma | forward | 515F-Y | 5'-GTGYCAGCMGCCGCGGTAA-3' |
-| 16S | alma | reverse | 926R | 5'-CCGYCAATTYMTTTRAGTTT-3' |
-| 16S | osd | forward | 515F | 5'-GTGCCAGCMGCCGCGGTAA-3' |
-| 16S | osd | reverse | 806R | 5'-GGACTACHVGGGTWTCTAAT-3' | 
-| 18S | osd | forward | TAReuk454FWD1 | 5′-CCAGCASCYGCGGTAATTCC-3′ |
-| 18S | osd | reverse | TAReukREV3_modified | 5'-ACTTTCGTTCTTGATYRATGA-3' |
+| ribosomal subunit | designation | direction | label | sequence | reference |
+| :--- | :--- | :--- | :--- | :--- | :--- | 
+| 16S | alma | forward | 515F-Y | 5'-GTGYCAGCMGCCGCGGTAA-3' | [Parada et al., 2016](https://dx.doi.org/10.1111/1462-2920.13023) |
+| 16S | alma | reverse | 926R | 5'-CCGYCAATTYMTTTRAGTTT-3' | [Parada et al., 2016](https://dx.doi.org/10.1111/1462-2920.13023) |
+| 16S | osd | forward | 515F | 5'-GTGCCAGCMGCCGCGGTAA-3' |  [Caporaso et al., 2012](https://dx.doi.org/10.1038/ismej.2012.8) |
+| 16S | osd | reverse | 806R | 5'-GGACTACHVGGGTWTCTAAT-3' |  [Caporaso et al., 2012](https://dx.doi.org/10.1038/ismej.2012.8) |
+| 18S | osd | forward | TAReuk454FWD1 | 5′-CCAGCASCYGCGGTAATTCC-3′ | [Stoeck et al., 2010](10.1111/j.1365-294X.2009.04480.x) |
+| 18S | osd | reverse | TAReukREV3_modified | 5'-ACTTTCGTTCTTGATYRATGA-3' | modified after [Stoeck et al., 2010](10.1111/j.1365-294X.2009.04480.x) |
           
 ## 16S datasets
 * OSD 2015 (alma-alma)
