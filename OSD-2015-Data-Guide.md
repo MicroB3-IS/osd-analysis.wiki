@@ -9,7 +9,9 @@ After reading this guide, you should:
 # Overview of Datasets
 
 ## Primers
-In 2015 we started using a new primer pair, designated **alma-alma** (to be distinguished from the original, designated **osd-osd**). The 16S **osd-osd** primer pair is described in [Caporaso et al., 2012](https://dx.doi.org/10.1038/ismej.2012.8) (see Supplementary Material). The 16S **alma-alma** primer pair is described in [Parada et al., 2016](https://dx.doi.org/10.1111/1462-2920.13023). The 18S **osd-osd** primer pair is based on [Stoeck et al., 2010](10.1111/j.1365-294X.2009.04480.x) -  **PLEASE NOTE** the sequence of the reverse primer was modified by adding an extra TGA triplet at the 3' end. An overview table is available below.
+In 2015 we started using a new primer pair, designated **alma-alma** (to be distinguished from the original, designated **osd-osd**). The 16S **osd-osd** primer pair is described in [Caporaso et al., 2012](https://dx.doi.org/10.1038/ismej.2012.8) (see Supplementary Material). The 16S **alma-alma** primer pair is described in [Parada et al., 2016](https://dx.doi.org/10.1111/1462-2920.13023). The 18S **osd-osd** primer pair is based on [Stoeck et al., 2010](10.1111/j.1365-294X.2009.04480.x) - 
+
+ **PLEASE NOTE** the sequence of the reverse primer was modified by adding an extra TGA triplet at the 3' end. An overview table is available below.
 
 | ribosomal subunit | designation | direction | label | sequence | reference |
 | :--- | :--- | :--- | :--- | :--- | :--- | 
@@ -35,7 +37,7 @@ Several Blanks, a staggered community and an even community samples were sequenc
  * The DNA extractions (for both OSD and MYOSD) were done using eight DNA extraction kits. For each kit one extraction was done on sterile water to ensure the kit was not contaminated.
  * **IMPORTANT NOTE:** Sample OSD203 was sent as a blank to the sequencing center but the results (e.g. SILVAngs analysis) we got suggest the labels were mixed up and this is now a valid water sample, but unfortunately we cannot trace back which water sample that might be. The sample is available in all datasets and is included in the [SILVAngs Analysis](#SILVAngs Analysis).
 
-* Several blanks from OSD 2014 were re-sequenced with the **lma-alma** primer pair. An overview table is available below.
+* Several blanks from OSD 2014 were re-sequenced with the **alma-alma** primer pair. An overview table is available below.
 
 | sample label | community |
 | --- | --- | 
