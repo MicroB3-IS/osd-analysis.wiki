@@ -1,6 +1,6 @@
 # Welcome to the OSD community Analysis Collaboration Pages
 
-Here we document all about the analysis efforts done with [Ocean Sampling Day](http://www.oceansamplingday.org) data.
+Here we document the [Ocean Sampling Day (OSD)](http://www.oceansamplingday.org) data incl. availability, links and documentation about processing procedures and data structures.
 
 # OSD and MyOSD Analysis
 Repository for all Ocean Sampling Day related source code with information on how-to access OSD data
