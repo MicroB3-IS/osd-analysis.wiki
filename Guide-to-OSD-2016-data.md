@@ -29,11 +29,11 @@ Several blank samples were sequenced with the 16S alma-alma primer pair as contr
 ### Others 
 | sample label | comment / description |
 | :---| :---| 
-| MYOSD461_2016-06_1 | control in compliance with the MyOSD sampling protocol.
-| MYOSD461_2016-06_2 | first contamination step, by placing syringe and filter on the ground
-| MYOSD1261_2016-06_1 | intense contamination step, by placing filter and syringe on the ground and by touching Sterivex and syringe openings without gloves 
-| MYOSD0_2016-06_7 | Blu Tak experiment |
-| MYOSD0_2016-06_8 | Blu Tak experiment |
+| MYOSD0_2016-06_1 | control in compliance with the MyOSD sampling protocol.
+| MYOSD0_2016-06_2 | first contamination step, by placing syringe and filter on the ground
+| MYOSD0_2016-06_3 | intense contamination step, by placing filter and syringe on the ground and by touching Sterivex and syringe openings without gloves 
+| MYOSD0_2016-06_10 | Blu Tak experiment |
+| MYOSD0_2016-06_11 | Blu Tak experiment |
 
 ## Sample labeling
 All samples described here are labelled using the same labeling scheme as the [2015 datasets](Guide-to-2015-data#sample-labeling), which is independent of the sample metadata, and therefore different from the labeling in the 2014. 
