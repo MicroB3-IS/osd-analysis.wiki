@@ -19,12 +19,21 @@ The 16S **alma-alma** primer pair is described in [Parada et al., 2016](https://
 ## 16S datasets
 * MYOSD 2016 (alma-alma)
 * OSD 2016 (alma-alma)
+* One sample from OSD 2015 ()
 
 ## Technical samples
-Several Blanks, a staggered community and an even community samples were sequenced with the 16S alma-alma primer pair as controls.
- * **COMING SOON** A complete list of technical samples will be posted ASAP.
- * The DNA extractions were done using DNA extraction kits. For each kit one extraction was done on sterile water to ensure the kit was not contaminated.
-
+### Blanks
+Several blank samples were sequenced with the 16S alma-alma primer pair as controls. The DNA extractions were done using DNA extraction kits. For each kit one extraction was done on sterile water to ensure the kit was not contaminated. These blank samples are labelled as follows:
+* For MYOSD 2016, any sample whose label starts with **MYOSD0** (i.e. site_id=0, see section [Sample labeling](#Sample-labeling)) is a blank except for the samples listed below as other technical samples.
+* For OSD 2016, any sample whose label starts with **OSD0** (i.e. site_id=0, see section [Sample labeling](#Sample-labeling) is a blank except for the samples listed below as other technical samples.
+### Others 
+| sample label | comment / description |
+| :---| :---| 
+| MYOSD461_2016-06_1 | control in compliance with the MyOSD sampling protocol.
+| MYOSD461_2016-06_2 | first contamination step, by placing syringe and filter on the ground
+| MYOSD1261_2016-06_1 | intense contamination step, by placing filter and syringe on the ground and by touching Sterivex and syringe openings without gloves 
+| MYOSD0_2016-06_7 | Blu Tak experiment |
+| MYOSD0_2016-06_8 | Blu Tak experiment |
 
 ## Sample labeling
 All samples described here are labelled using the same labeling scheme as the [2015 datasets](Guide-to-2015-data#sample-labeling), which is independent of the sample metadata, and therefore different from the labeling in the 2014. 
