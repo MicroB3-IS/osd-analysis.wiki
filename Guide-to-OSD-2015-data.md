@@ -75,11 +75,11 @@ Where:
 # Sequence data
 ## Access
 All sequence datasets (both raw and workable) are available here:
-* OSD 2015 16S alma-alma (147 samples, including blanks, see [Technical samples](#Technical samples) for more details): [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fdatasets%2Fraw%2Frdna%2Falma-alma) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fdatasets%2Fworkable%2Frdna%2Falma-alma)
-* MyOSD 2015 16S alma-alma (167 samples): [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fmyosd%2Fdatasets%2Fraw%2Frdna%2Falma-alma) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fmyosd%2Fdatasets%2Fworkable%2Frdna)
-* OSD 2015 18S osd-osd (139 samples): [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fdatasets%2Fraw%2Frdna%2Fosd-osd) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fdatasets%2Fworkable%2Frdna%2Fosd-osd)
-* OSD 2014 16S alma-alma (162 samples): [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2014%2Fosd2014_alma-alma%2Fdatasets%2Fraw%2Frdna) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2014%2Fosd2014_alma-alma%2Fdatasets%2Fworkable%2Frdna)
-* Technical samples (6 samples, see [Technical samples](#Technical samples) for more details): [raw](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Ftechnical%2Fraw%2Frdna) - [workable](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Ftechnical%2Fworkable%2Frdna)
+* OSD 2015 16S alma-alma (147 samples, including blanks, see [Technical samples](#Technical samples) for more details): [raw](https://mb3is.megx.net/osd-files?path=%2F2015%2Fosd%2Fdatasets%2Fraw%2Frdna%2Falma-alma) - [workable](https://mb3is.megx.net/osd-files?path=%2F2015%2Fosd%2Fdatasets%2Fworkable%2Frdna%2Falma-alma)
+* MyOSD 2015 16S alma-alma (167 samples): [raw](https://mb3is.megx.net/osd-files?path=%2F2015%2Fmyosd%2Fdatasets%2Fraw%2Frdna%2Falma-alma) - [workable](https://mb3is.megx.net/osd-files?path=%2F2015%2Fmyosd%2Fdatasets%2Fworkable%2Frdna)
+* OSD 2015 18S osd-osd (139 samples): [raw](https://mb3is.megx.net/osd-files?path=%2F2015%2Fosd%2Fdatasets%2Fraw%2Frdna%2Fosd-osd) - [workable](https://mb3is.megx.net/osd-files?path=%2F2015%2Fosd%2Fdatasets%2Fworkable%2Frdna%2Fosd-osd)
+* OSD 2014 16S alma-alma (162 samples): [raw](https://mb3is.megx.net/osd-files?path=%2F2014%2Fosd2014_alma-alma%2Fdatasets%2Fraw%2Frdna) - [workable](https://mb3is.megx.net/osd-files?path=%2F2014%2Fosd2014_alma-alma%2Fdatasets%2Fworkable%2Frdna)
+* Technical samples (6 samples, see [Technical samples](#Technical samples) for more details): [raw](https://mb3is.megx.net/osd-files?path=%2F2015%2Ftechnical%2Fraw%2Frdna) - [workable](https://mb3is.megx.net/osd-files?path=%2F2015%2Ftechnical%2Fworkable%2Frdna)
 
 All sequence data will be submitted for long-term archival to the [European Nucleotide Archive (ENA)](http://www.ebi.ac.uk/ena/) (see ENA umbrella project [PRJEB5129](http://www.ebi.ac.uk/ena/data/view/PRJEB5129) and/or [OSD 2014 Data Guide](OSD 2014 Data Guide)), once the manual curation of the contextual data is finalized (see section [Contextual Data](#Contextual Data) for more detail).
 
@@ -92,7 +92,7 @@ The contextual data for OSD 2015 and MyOSD 2015 is currently being manually cura
 # SILVAngs Analysis
 The SILVAngs analysis was carried out with SILVA version 123.1 as a reference. The results can be found here:
 
-* [OSD 2015 16S alma-alma](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fsilva-ngs%2F16s%2Flgc%2Falma-alma) (all six technical samples included in the analysis)
-* [MyOSD 2015 16S alma-alma](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fmyosd%2Fsilva-ngs%2F16s%2Flgc%2Falma-alma) (all six technical samples included in the analysis)
-* [OSD 2015 18S osd-osd](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2015%2Fosd%2Fsilva-ngs%2F18s%2Flgc%2Fosd-osd) (**WARNING** all six technical samples included in the analysis; however technical samples are 16S whereas this dataset is 18S)
-* [OSD 2014 16S alma-alma](https://owncloud.mpi-bremen.de/index.php/s/RDB4Jo0PAayg3qx?path=%2F2014%2Fosd2014_alma-alma%2Fsilva-ngs)
+* [OSD 2015 16S alma-alma](https://mb3is.megx.net/osd-files?path=%2F2015%2Fosd%2Fsilva-ngs%2F16s%2Flgc%2Falma-alma) (all six technical samples included in the analysis)
+* [MyOSD 2015 16S alma-alma](https://mb3is.megx.net/osd-files?path=%2F2015%2Fmyosd%2Fsilva-ngs%2F16s%2Flgc%2Falma-alma) (all six technical samples included in the analysis)
+* [OSD 2015 18S osd-osd](https://mb3is.megx.net/osd-files?path=%2F2015%2Fosd%2Fsilva-ngs%2F18s%2Flgc%2Fosd-osd) (**WARNING** all six technical samples included in the analysis; however technical samples are 16S whereas this dataset is 18S)
+* [OSD 2014 16S alma-alma](https://mb3is.megx.net/osd-files?path=%2F2014%2Fosd2014_alma-alma%2Fsilva-ngs)
