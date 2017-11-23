@@ -57,7 +57,7 @@ In summary the pre-processing results in two kinds of quality controlled sequenc
 
 ### Environmental Data
 
-* Measured by OSD Site Coordinators: [OSD 2014 Environmental Metadata](http://mb3is.megx.net/osd-files/download?path=/2014/samples&files=OSD2014_environmental_metadata_2015-11-17.csv) 
+* Measured by OSD Site Coordinators: [OSD 2014 Environmental Metadata](http://mb3is.megx.net/osd-files/download?path=/2014/samples&files=OSD2014-env_data_2017-11-23.csv) 
   * CSV with '|' (pipe) as delimiter and UTF-8 encoded 
   * take care adjust the settings accordingly while importing this into e.g. EXCEL
   * [Detailed documentation of file structure and content](https://github.com/MicroB3-IS/osd-analysis/wiki/OSD-2014-environmental-data-csv-documentation)
