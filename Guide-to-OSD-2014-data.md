@@ -25,7 +25,7 @@ This resulted
 [Material and Methods for "OSD 2014 - from sampling to sequencing" can be downloaded here]
 (http://mb3is.megx.net/osd-files?path=/2014/protocols)
 
-Please note that we have different sequencing centers who did sequencing:
+Please note that we have different sequencing centers who did sequencing :
 
 1. LGC Genomics (shorthand: lgc), our main sequencing center who did metagenomes and 16/18S from protocol NPL022
 2. LifeWatch Italy (shorthand: lw), who kindly provided sequencing for protocol NE08 samples [see protocol for details](http://mb3is.megx.net/osd-files/download?path=/2014/protocols&files=OSD2014_protocol_B_18S_V4andV9_Sequencing_LifeWath_MoBiLab_BARI.pdf)
